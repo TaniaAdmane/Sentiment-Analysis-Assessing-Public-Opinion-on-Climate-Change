@@ -55,3 +55,16 @@ Analyzed correlation with renewable energy stocks:
 - Clearway Energy (CWEN)
 - First Solar (FSLR)
 
+## Project Structure
+
+```
+├── data/
+│   ├── canicule.csv
+│   ├── foret.csv
+│   ├── glacier.csv
+│   └── *_news.csv
+├── scripts/
+│   └── nyt_scraper.py
+│   └── main.ipynb
+└── README.md
+```
